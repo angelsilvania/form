@@ -1,0 +1,146 @@
+body {
+  background: linear-gradient(135deg, #e3f2fd, #bbdefb); /* Lighter, fresher blue gradient */
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+  animation: fadeIn 0.5s ease-in; /* Subtle page load animation */
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.page-title {
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #1565c0; /* Deeper blue for contrast */
+  text-shadow: 0 2px 4px rgba(0,0,0,0.1); /* Subtle shadow */
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 20px; /* More rounded for a modern look */
+  border: none;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1); /* Enhanced shadow */
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth hover effect */
+}
+
+.card:hover {
+  transform: translateY(-5px); /* Lift on hover */
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.card-header {
+  background: linear-gradient(135deg, #42a5f5, #1e88e5); /* Vibrant blue gradient */
+  color: #ffffff;
+  font-weight: 600;
+  border-bottom: none;
+  border-radius: 20px 20px 0 0;
+}
+
+.form-label {
+  color: #424242;
+  font-weight: 600;
+}
+
+.form-control,
+.form-select {
+  background: #f8f9fa;
+  border: 2px solid #e3f2fd;
+  color: #333;
+  border-radius: 15px; /* More rounded */
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #42a5f5;
+  box-shadow: 0 0 0 0.2rem rgba(66, 165, 245, 0.25);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #42a5f5, #1976d2); /* Fresh blue gradient */
+  border: none;
+  border-radius: 15px;
+  font-weight: 600;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-primary:hover {
+  transform: scale(1.05); /* Slight grow on hover */
+  box-shadow: 0 5px 15px rgba(66, 165, 245, 0.4);
+}
+
+.btn-secondary {
+  border-radius: 15px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.btn-secondary:hover {
+  background-color: #e3f2fd;
+  color: #1565c0;
+}
+
+.btn-danger {
+  border-radius: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-danger:hover {
+  background-color: #d32f2f;
+}
+
+.btn-warning {
+  border-radius: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-warning:hover {
+  background-color: #f57c00;
+}
+
+.search-box {
+  background: #f8f9fa;
+  border: 2px solid #e3f2fd;
+  color: #333;
+  border-radius: 15px;
+  transition: border-color 0.3s ease;
+}
+
+.search-box:focus {
+  border-color: #42a5f5;
+}
+
+.table {
+  color: #333;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+thead {
+  background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+  color: #1565c0;
+}
+
+tbody tr {
+  transition: background-color 0.3s ease;
+}
+
+tbody tr:hover {
+  background-color: #e8f5e8; /* Light green hover for freshness */
+}
+
+/* Highlight minors with a fresher style */
+.minor {
+  background: linear-gradient(90deg, #ffebee, #ffcdd2) !important;
+  border-left: 5px solid #e53935;
+  animation: pulse 2s infinite; /* Subtle pulse for minors */
+}
+
+@keyframes pulse {
+  0% { opacity: 1; }
+  50% { opacity: 0.8; }
+  100% { opacity: 1; }
+}
